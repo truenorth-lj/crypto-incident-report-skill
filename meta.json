@@ -1,9 +1,19 @@
 {
   "name": "Crypto Incident Report",
-  "slug": "taiwan-crypto-incident-report",
-  "version": "1.1.0",
-  "platforms": ["codex", "claude-code", "openclaw"],
-  "entry_point": "skills/taiwan-crypto-incident-report/SKILL.md",
+  "slug": "crypto-incident-report",
+  "version": "1.1.1",
+  "platforms": [
+    "codex",
+    "claude-code",
+    "openclaw"
+  ],
+  "entry_point": "skills/crypto-incident-report/SKILL.md",
   "description": "Prepare an English or Traditional Chinese police briefing, evidence appendix and issuer contact guide for crypto incidents.",
-  "triggers": ["台灣加密貨幣報案", "錢包被盜", "虛擬貨幣詐騙", "整理報案證據", "crypto theft in Taiwan"]
+  "triggers": [
+    "台灣加密貨幣報案",
+    "錢包被盜",
+    "虛擬貨幣詐騙",
+    "整理報案證據",
+    "crypto theft in Taiwan"
+  ]
 }

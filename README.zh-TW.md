@@ -1,10 +1,10 @@
 # 加密資產報案整理
 
-[English](README.md) · 繁體中文
+[English](README.md) · 台灣（繁體中文）
 
 把錢包被盜、交易所帳戶遭接管或虛擬貨幣詐騙的零散資料，整理成繁中或英文的**一頁報案摘要與證據附件**。可以跟著地區選正式報案入口，也能查穩定幣的發行方與聯絡方式。
 
-若在台灣，可先就近到派出所報案，資料可以後續補交。疑似詐騙可向 165 諮詢，緊急需警方處理可打 110。[台灣及境外報案方式](skills/taiwan-crypto-incident-report/references/reporting-jurisdictions.md)
+若在台灣，可先就近到派出所報案，資料可以後續補交。疑似詐騙可向 165 諮詢，緊急需警方處理可打 110。[台灣及境外報案方式](skills/crypto-incident-report/references/reporting-jurisdictions.md)
 
 ## 安裝
 
@@ -12,15 +12,15 @@
 
 ```sh
 # skills CLI
-npx skills add truenorth-lj/taiwan-crypto-incident-report-skill --skill taiwan-crypto-incident-report
+npx skills add truenorth-lj/crypto-incident-report-skill --skill crypto-incident-report
 
 # OpenClaw / ClawHub（該版本通過平台掃描後可安裝）
-clawhub install taiwan-crypto-incident-report
+clawhub install crypto-incident-report
 ```
 
-[skills.sh 安裝頁](https://skills.sh/truenorth-lj/taiwan-crypto-incident-report-skill/taiwan-crypto-incident-report) · [ClawHub 安裝頁](https://clawhub.ai/truenorth-lj/skills/taiwan-crypto-incident-report)
+[skills.sh 安裝頁](https://skills.sh/truenorth-lj/crypto-incident-report-skill/crypto-incident-report) · [ClawHub 安裝頁](https://clawhub.ai/truenorth-lj/skills/crypto-incident-report)
 
-也可下載 GitHub 專案，把 `skills/taiwan-crypto-incident-report/` 整個資料夾放進專案的 `.agents/skills/`（Codex）、`.claude/skills/`（Claude Code）或 `skills/`（OpenClaw 工作區）。
+也可下載 GitHub 專案，把 `skills/crypto-incident-report/` 整個資料夾放進專案的 `.agents/skills/`（Codex）、`.claude/skills/`（Claude Code）或 `skills/`（OpenClaw 工作區）。
 
 ## 使用
 
@@ -37,10 +37,10 @@ flowchart LR
     B --> E
 ```
 
-- [報案資料模板](skills/taiwan-crypto-incident-report/references/report-template.md)
+- [報案資料模板](skills/crypto-incident-report/references/report-template.md)
 - [虛構案例原始材料](examples/fictional-case-input.md)與[整理結果](examples/fictional-case-report.md)
-- [各地報案入口](skills/taiwan-crypto-incident-report/references/reporting-jurisdictions.md)
-- [USDT、USDC 等穩定幣的發行方與執法聯絡窗口](skills/taiwan-crypto-incident-report/references/stablecoin-contacts.md)
+- [各地報案入口](skills/crypto-incident-report/references/reporting-jurisdictions.md)
+- [USDT、USDC 等穩定幣的發行方與執法聯絡窗口](skills/crypto-incident-report/references/stablecoin-contacts.md)
 
 靈感來自區塊勢許明恩分享 Fluidkey 被盜後協助報案的經歷，以及該貼文下提出的 Agent Skill 構想。[原始貼文](https://substack.com/profile/917722-8a31660e6069/note/c-397250830)
 

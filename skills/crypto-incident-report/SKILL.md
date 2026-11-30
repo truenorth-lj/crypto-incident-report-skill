@@ -1,5 +1,5 @@
 ---
-name: taiwan-crypto-incident-report
+name: crypto-incident-report
 description: Prepare a police-report briefing and evidence appendix in English or Traditional Chinese for crypto theft, wallet compromise, exchange-account takeover, or scams. Use for reporting routes, transaction evidence, or urgent asset-preservation leads involving USDT, USDC, and other assets. 觸發情境：錢包被盜、虛擬貨幣詐騙、穩定幣凍結窗口、整理報案與鏈上證據。
 license: MIT-0
 ---
