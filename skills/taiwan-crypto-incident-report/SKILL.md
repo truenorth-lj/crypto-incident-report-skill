@@ -1,18 +1,20 @@
 ---
 name: taiwan-crypto-incident-report
-description: Prepare a Traditional Chinese police-report briefing and evidence appendix for suspected cryptocurrency theft, wallet compromise, exchange-account takeover, or crypto scams in Taiwan. Use when someone asks how to report a crypto incident in Taiwan, supplies wallets, transaction hashes, screenshots, or platform records for a report, or wants to organize an urgent asset-preservation lead. 觸發情境：錢包被盜、虛擬貨幣詐騙、USDT 被轉走、整理報案資料、補交鏈上證據。
+description: Prepare a police-report briefing and evidence appendix in English or Traditional Chinese for crypto theft, wallet compromise, exchange-account takeover, or scams. Use for reporting routes, transaction evidence, or urgent asset-preservation leads involving USDT, USDC, and other assets. 觸發情境：錢包被盜、虛擬貨幣詐騙、穩定幣凍結窗口、整理報案與鏈上證據。
 license: MIT-0
 ---
 
-# 台灣加密資產報案整理
+# Crypto Incident Report / 加密資產報案整理
 
-用現有資料寫出當事人能帶到派出所的繁中摘要與證據附件。採用[報案資料模板](references/report-template.md)。標示「民眾自備資料」，以報案人或提供資料者的角度撰寫。
+Prepare a one-page summary and evidence appendix in the language the user requests or is using. Use the [English template](references/report-template-en.md) or the [Traditional Chinese template](references/report-template.md). For bilingual copies, keep amounts, evidence IDs, dates and uncertainty identical. Select reporting channels by jurisdiction independently of the report language.
+
+用現有資料整理報案摘要與證據附件，標示「民眾自備資料」或 “Prepared by the reporting party”，以當事人或證據提供者的角度撰寫。
 
 ## 1. 先讓當事人能行動
 
-- 台灣案件可先就近到派出所報案，資料可後續補交。疑似詐騙可向 165 諮詢，緊急需警方處理可打 110。說明受理後可留存「受（處）理案件證明單」與編號。查詢窗口或想引用最新程序時，依[官方來源](references/taiwan-sources.md)回查。
-- 依現有資料先出草稿。資訊極少時，優先確認使用者角色、事件與發現時間（含時區），以及一筆交易或一份平台紀錄。最多先追問三項，待補欄位保留。若所在地已知為境外，照樣整理證據，把台灣報案管道當作有台灣關聯時的選項，避免推定管轄。
-- 請當事人保留原始匯出、對話、通知、登入警示與交易紀錄。涉及交易所時，可讓當事人從自己已知的官方入口聯絡客服並留存工單。保留附件原件，副本可按交付對象遮蔽。
+- 正在發生的案件先走所在地適用的報案或緊急管道。根據[各地報案入口](references/reporting-jurisdictions.md)回查官方說明，區分正式受理、預先填寫資料、諮詢和可疑訊息檢舉。台灣可就近到派出所，165 預製筆錄後依指示完成受理。說明如何留存案件編號或送件回執。
+- 依現有資料先出草稿。資訊極少時，優先確認使用者角色、事件與發現時間（含時區），以及一筆交易或一份平台紀錄。最多先追問三項，待補欄位保留。地區不明且影響管道時，詢問可報案的國家／地區，同時先整理證據；勿自行推定管轄。
+- 請當事人保留原始匯出、對話、通知、登入警示與交易紀錄。涉及交易所或託管平台時，可同步從當事人已知的官方入口通知平台、請其保全帳戶或紀錄，並留存工單。保留附件原件，副本可按交付對象遮蔽。
 - 收集最低限度資料。姓名、電話、證件與案號可留給當事人於正式管道補填。請勿索取或重複輸出助記詞、私鑰、驗證碼、密碼、會話憑證或完整證件號碼。當事人誤貼時提醒其停止分享，從草稿排除；任何公開示例必須使用虛構資料。案件附件和完整地址與身分的對照宜私下保存。
 
 ## 2. 把每項陳述連回證據
@@ -27,5 +29,5 @@ license: MIT-0
 
 1. **報案摘要**以一頁為目標。先寫何人陳述、何時發現、涉及平台或錢包、受影響資產、代表交易、有無時間敏感線索，以及希望警方協助的事項。僅摘要代表交易，用證據編號指向附件的完整資料。
 2. **證據附件**依模板輸出時間線、交易明細、證據索引、衝突與待補清單。保留完整地址與 TxID 供當事人私下交付。若另要可公開的版本，另做遮蔽副本並排除可連回個案的組合資訊。
-3. **資產保全線索**只在有明確來源時列出。填鏈、完整地址、代幣合約、最近一次查見時間與餘額、關聯證據和不確定性。建議請承辦單位評估是否向適當的平台或發行方查詢或保全。分別核對「曾觀察到餘額」、「已提出請求」、「已凍結」與「已返還」。
+3. **資產保全線索**只在有明確來源時列出。填鏈、完整地址、代幣合約、最近一次查見時間與餘額、關聯證據和不確定性。依[穩定幣聯絡指南](references/stablecoin-contacts.md)回查鏈與合約、發行方、公開客服和執法窗口，再請承辦單位評估是否請求平台或發行方保全。發行方條款所載能力與單案能否受理分開寫；客服工單與執法請求分開記。分別核對「曾觀察到餘額」、「已提出請求」、「已凍結」與「已返還」。
 4. 在交付前檢查摘要與附件的數字、證據編號、時區、轉移角色和查證狀態。預設交付 Markdown；僅在使用者指定且可本機產檔時另外輸出 PDF 或其他可列印格式。交由當事人確認、報案和補件。此技能以整理資料為限，避免自動送件、代寫公務函、聯絡涉案方、代簽或操作資產。
