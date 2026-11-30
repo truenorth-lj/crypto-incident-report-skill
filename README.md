@@ -12,9 +12,11 @@
 # skills CLI
 npx skills add truenorth-lj/taiwan-crypto-incident-report-skill --skill taiwan-crypto-incident-report
 
-# OpenClaw / ClawHub
+# OpenClaw / ClawHub（該版本通過平台掃描後可安裝）
 clawhub install taiwan-crypto-incident-report
 ```
+
+[skills.sh 安裝頁](https://skills.sh/truenorth-lj/taiwan-crypto-incident-report-skill/taiwan-crypto-incident-report) · [ClawHub 安裝頁](https://clawhub.ai/truenorth-lj/skills/taiwan-crypto-incident-report)
 
 也可下載 GitHub 專案，把 `skills/taiwan-crypto-incident-report/` 整個資料夾放進專案的 `.agents/skills/`（Codex）、`.claude/skills/`（Claude Code）或 `skills/`（OpenClaw 工作區）。
 
